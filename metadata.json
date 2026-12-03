@@ -1,0 +1,6 @@
+{
+  "name": "QASR AL-HADAYA — قصر الهدايا",
+  "description": "Luxury gift boutique in Jijel, Algeria offering curated gift boxes, fine perfumes, wedding & engagement presentations, and floral bouquets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-royal: #004B3A;
+  --color-emerald-deep: #00352B;
+  --color-gold-luxury: #C9A34A;
+  --color-gold-highlight: #E4C878;
+  --color-charcoal-ink: #151719;
+  --color-ivory-warm: #F8F5EF;
+
+  --font-arabic: "Cairo", system-ui, sans-serif;
+  --font-serif-luxury: "Playfair Display", Georgia, serif;
+  --font-sans-luxury: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #F8F5EF;
+    color: #151719;
+  }
+
+  html[lang="ar"] body {
+    font-family: var(--font-arabic);
+  }
+
+  html[lang="fr"] body,
+  html[lang="en"] body {
+    font-family: var(--font-sans-luxury);
+  }
+
+  html[lang="fr"] .font-display,
+  html[lang="en"] .font-display {
+    font-family: var(--font-serif-luxury);
+  }
+
+  html[lang="ar"] .font-display {
+    font-family: var(--font-arabic);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-reveal {
+  animation: heroFadeUp 450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-reveal-delayed {
+  animation: heroFadeUp 550ms cubic-bezier(0.16, 1, 0.3, 1) 80ms both;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
